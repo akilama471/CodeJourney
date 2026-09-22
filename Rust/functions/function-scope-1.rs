@@ -27,6 +27,16 @@ println!("Result: {}", result);
 /*
  * Variables in the Same Scope
  */
-lex x = 5;
-let x = 10;
+let x = 5;
+let x = 10; // this one repalce first x =5.
 println!("x is: {}", x); // prints 10
+
+/*
+ * Variables in the Diffrent Scope
+ */
+let x = 5;
+{
+  let x = 10;
+  println!("Inside block: {}", x);
+}
+println!("Outside block: {}", x);
